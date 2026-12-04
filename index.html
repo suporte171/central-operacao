@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Central de Operações</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🫀</text></svg>">
+</head>
+<body>
+<div id="particles-js"></div>
+<div class="hd"><strong>🫀 Central de Operações</strong>
+<nav>
+<button class="nb" data-a="tab" data-t="home">🏠 Início</button>
+<button class="nb" data-a="tab" data-t="at">📞 Atendimentos</button>
+<button class="nb" data-a="tab" data-t="tk">📋 Tarefas</button>
+<button class="nb" data-a="tab" data-t="eq">🩺 Equipamentos</button>
+<button class="nb" data-a="tab" data-t="hi">📊 Histórico</button>
+<button class="nb" data-a="tab" data-t="cf">⚙️ Procedimentos</button>
+</nav>
+<button class="btn sm" style="margin-left:auto" data-a="bk">Backup</button></div>
+<main id="app"></main>
+<div id="modal" hidden></div><div id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": {
+      "value": 65,
+      "density": {
+        "enable": true,
+        "value_area": 900
+      }
+    },
+    "color": {
+      "value": "#547D98"
+    },
+    "shape": {
+      "type": "circle"
+    },
+    "opacity": {
+      "value": 0.8,
+      "random": false
+    },
+    "size": {
+      "value": 3.5,
+      "random": true
+    },
+    "line_linked": {
+      "enable": true,
+      "distance": 160,
+      "color": "#547D98",
+      "opacity": 0.75,
+      "width": 1.4
+    },
+    "move": {
+      "enable": true,
+      "speed": 1.2,
+      "direction": "none",
+      "random": false,
+      "straight": false,
+      "out_mode": "out"
+    }
+  },
+  "interactivity": {
+    "detect_on": "canvas",
+    "events": {
+      "onhover": {
+        "enable": true,
+        "mode": "grab"
+      },
+      "onclick": {
+        "enable": true,
+        "mode": "push"
+      },
+      "resize": true
+    },
+    "modes": {
+      "grab": {
+        "distance": 140,
+        "line_linked": {
+          "opacity": 0.5
+        }
+      },
+      "push": {
+        "particles_nb": 3
+      }
+    }
+  },
+  "retina_detect": true
+});
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>
